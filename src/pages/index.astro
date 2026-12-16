@@ -4,7 +4,7 @@ import Base from "@/layouts/Base.astro";
 import { getListPage } from "@/lib/contentParser.astro";
 import { markdownify } from "@/lib/utils/textConverter";
 import { FaCheck } from "react-icons/fa";
-import { contact, faqs, plans } from "@/data/eranovum";
+import { contact, faqs, plans, testimonials } from "@/data/eranovum";
 
 const homepage = await getListPage("homepage", "-index");
 const { banner, features } = homepage.data;
@@ -281,6 +281,37 @@ const services = [
     </div>
   </section>
   <!-- /FAQ -->
+
+  <!-- Client opinions -->
+  <section class="section">
+    <div class="container">
+      <h2 class="mb-4 text-center">What our clients say</h2>
+      <p class="mx-auto mb-12 max-w-2xl text-center">
+        Two of the businesses we look after, in their own words.
+      </p>
+      <div class="row gy-6 justify-center">
+        {
+          testimonials.map((testimonial) => (
+            <div class="md:col-6">
+              <figure class="flex h-full flex-col rounded-2xl border border-border p-8 dark:border-darkmode-border">
+                <blockquote class="mb-8 flex-1 text-lg leading-relaxed">
+                  {testimonial.quote}
+                </blockquote>
+                <figcaption class="border-t border-border pt-5 dark:border-darkmode-border">
+                  <p class="font-semibold">{testimonial.name}</p>
+                  <p class="text-sm opacity-80">{testimonial.client}</p>
+                  <a class="mt-2 inline-block text-sm underline" href={`/case-studies/${testimonial.slug}`}>
+                    Read the case study
+                  </a>
+                </figcaption>
+              </figure>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+  <!-- /Client opinions -->
 
   <!-- Contact -->
   <section class="section bg-gradient" id="contact">

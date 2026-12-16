@@ -1,13 +1,14 @@
 ---
 import Base from "@/layouts/Base.astro";
 import PageHeader from "@/partials/PageHeader.astro";
-import { cases } from "@/data/eranovum";
+import { cases, testimonials } from "@/data/eranovum";
 
 export function getStaticPaths() {
   return cases.map((item) => ({ params: { slug: item.slug }, props: { item } }));
 }
 
 const { item } = Astro.props;
+const testimonial = testimonials.find((entry) => entry.slug === item.slug);
 const title = item.title;
 const meta_title = item.client;
 const description = item.summary;
@@ -36,6 +37,17 @@ const description = item.summary;
               )}
             </div>
           ))}
+          {testimonial && (
+            <figure class="mt-10 rounded-2xl bg-gradient p-8">
+              <blockquote class="mb-6 text-lg leading-relaxed">
+                {testimonial.quote}
+              </blockquote>
+              <figcaption class="border-t border-border pt-5 dark:border-darkmode-border">
+                <p class="font-semibold">{testimonial.name}</p>
+                <p class="text-sm opacity-80">{testimonial.client}</p>
+              </figcaption>
+            </figure>
+          )}
           <div class="mt-10 flex flex-wrap gap-4">
             <a class="btn btn-primary" href="/contact">Talk to an engineer</a>
             <a class="btn btn-outline-primary" href="/case-studies">More case studies</a>

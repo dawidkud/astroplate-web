@@ -93,6 +93,23 @@ export const faqs = [
   },
 ];
 
+export const testimonials = [
+  {
+    client: "RAIL (Rope Access In London)",
+    name: "Artur",
+    quote:
+      "Most of my team is out on sites across London, so the office has to work without anyone watching it. Era Novum set up the Wi-Fi, the firewall and one shared place for quotes, job sheets and site photos. It backs up every day, and staff on site can reach it securely. We have been with them since 2017. When something breaks, I call an engineer who already knows our setup, and it gets fixed.",
+    slug: "rail",
+  },
+  {
+    client: "Treatments with Integrity",
+    name: "Irek",
+    quote:
+      "The old internet dropped out during video calls and the far treatment rooms had no signal. Era Novum put in a business fibre line with a 4G backup, added UniFi access points across the studio, and gave me secure access to the practice system from home or while travelling. I use a MacBook and they look after it, updates and backups included. Sessions run without dropouts now, and when the main line fails the backup takes over.",
+    slug: "twi",
+  },
+];
+
 export type CaseStudy = {
   slug: 'rail' | 'twi';
   client: string;
