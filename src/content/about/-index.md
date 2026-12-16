@@ -39,6 +39,7 @@ Decades of hands-on experience with enterprise-grade systems — now deployed fo
 - **IP telephony:** SIP trunking, hosted PBX (Mitel, Switchvox, 3CX), handset provisioning, failover, call recording, integration with PMS/CRM.
 - **File storage & sharing:** TrueNAS/ZFS, QNAP, Nextcloud, SMB/NFS/S3 — on-prem, hybrid, or cloud-backed. Permissions, snapshots, replication.
 - **Backup & disaster recovery:** immutable backups, air-gapped copies, Veeam, Proxmox Backup Server, RTO/RPO planning, test restores.
+- **CCTV & entry systems:** IP cameras, NVR/VMS, Paxton Net2/Net10 access control, door entry, integration with Wi-Fi and firewalls.
 
 ### How we work
 
