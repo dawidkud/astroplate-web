@@ -2,7 +2,7 @@
 title: "About Era Novum IT"
 meta_title: "About"
 description: "About Era Novum IT. IT support, networks and firewalls for small London businesses."
-image: "/images/image-placeholder.png"
+image: "/images/about-server-room.jpg"
 draft: false
 ---
 
