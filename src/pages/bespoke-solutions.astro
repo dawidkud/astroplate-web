@@ -4,7 +4,7 @@ import PageHeader from "@/partials/PageHeader.astro";
 
 const title = "Bespoke IT and Open-Source Solutions";
 const meta_title = "Bespoke Solutions";
-const description = "Open-source and hybrid IT for small businesses: firewalls, virtualisation, storage and networks without the annual licence bill.";
+const description = "Face-to-face IT support for London businesses: open-source software, affordable second-hand hardware, no ticket queues, no vendor lock-in.";
 ---
 
 <Base title={title} meta_title={meta_title} description={description}>
@@ -12,33 +12,76 @@ const description = "Open-source and hybrid IT for small businesses: firewalls, 
   <section class="section">
     <div class="container">
       <div class="row justify-center">
-        <div class="lg:col-10">
-          <p class="mb-8 text-lg">Per-seat licences add up. We install open-source and hybrid systems that do the same job, and you keep the keys to them.</p>
-          <div class="row gy-4">
-            <div class="md:col-6">
-              <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
-                <p class="mb-3 inline-block rounded bg-red-500/10 px-3 py-1 text-sm font-semibold text-red-500">The Usual Bill</p>
-                <h2 class="h4 mb-4">Licences and Lock-In</h2>
-                <ul class="space-y-3">
-                  <li><strong>✕</strong> Per-user, per-device and per-gigabyte subscriptions.</li>
-                  <li><strong>✕</strong> Hardware replaced on the vendor's schedule, not yours.</li>
-                  <li><strong>✕</strong> Settings only the vendor can read, so leaving is painful.</li>
-                  <li><strong>✕</strong> Support for the licence, not for the problem in front of you.</li>
-                </ul>
-              </div>
-            </div>
-            <div class="md:col-6">
-              <div class="h-full rounded-2xl border border-primary bg-light p-8 dark:bg-darkmode-light">
-                <p class="mb-3 inline-block rounded bg-primary/10 px-3 py-1 text-sm font-semibold">What We Do Instead</p>
-                <h2 class="h4 mb-4">You Own the Kit</h2>
-                <ul class="space-y-3">
-                  <li><strong>✓</strong> <strong>Lower licence costs:</strong> open-source (FreeBSD, Linux) covers most of what a small business needs.</li>
-                  <li><strong>✓</strong> <strong>Yours to keep:</strong> standard, documented systems you control.</li>
-                  <li><strong>✓</strong> <strong>Built for uptime:</strong> the same approach we used in hotels.</li>
-                  <li><strong>✓</strong> <strong>Direct support:</strong> you talk to the engineer who built it.</li>
-                </ul>
-              </div>
-            </div>
+        <div class="lg:col-10 text-center mb-12">
+          <p class="mb-4 text-lg">Face-to-face support, open-source software, and affordable second-hand hardware. No ticket queues, no per-seat licences, no lock-in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-12">
+        <h2 class="mb-4">How We're Different</h2>
+        <p class="mx-auto max-w-2xl">Most IT providers push enterprise gear and lock you into subscriptions. We do the opposite.</p>
+      </div>
+      <div class="row gy-4">
+        <div class="md:col-4">
+          <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
+            <div class="text-3xl mb-4">🤝</div>
+            <h3 class="h4 mb-3">Face-to-Face, Not Ticket Queues</h3>
+            <p class="opacity-90">You talk to the engineer who knows your setup. No tier-1 scripts, no bouncing between agents, no "have you tried rebooting" when the fibre is down.</p>
+          </div>
+        </div>
+        <div class="md:col-4">
+          <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
+            <div class="text-3xl mb-4">💰</div>
+            <h3 class="h4 mb-3">Affordable Hardware, Not Enterprise Prices</h3>
+            <p class="opacity-90">We source reliable second-hand enterprise gear — firewalls, switches, servers — at a fraction of new cost. Your budget buys capability, not a vendor's margin.</p>
+          </div>
+        </div>
+        <div class="md:col-4">
+          <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
+            <div class="text-3xl mb-4">🔓</div>
+            <h3 class="h4 mb-3">Open Source, No Lock-In</h3>
+            <p class="opacity-90">OPNsense, Proxmox, TrueNAS, WireGuard, Linux. You own the config, the data, and the keys. If we part ways, you keep everything — documented and working.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-gradient">
+    <div class="container">
+      <div class="text-center mb-12">
+        <h2 class="mb-4">Where the Money Goes</h2>
+        <p class="mx-auto max-w-2xl">A typical IT bill is mostly licences and support contracts. Here is the difference.</p>
+      </div>
+      <div class="row gy-4">
+        <div class="md:col-6">
+          <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
+            <p class="mb-3 inline-block rounded bg-red-500/10 px-3 py-1 text-sm font-semibold text-red-500">Typical MSP Model</p>
+            <h2 class="h4 mb-4">Licences, Lock-In &amp; Hidden Costs</h2>
+            <ul class="space-y-3">
+              <li><strong>✕</strong> Per-user, per-device, per-gigabyte subscriptions that never stop.</li>
+              <li><strong>✕</strong> New hardware on the vendor's refresh cycle — £10k+ for a firewall pair.</li>
+              <li><strong>✕</strong> Proprietary configs only the vendor can read. Leaving is painful.</li>
+              <li><strong>✕</strong> Support for the licence, not for the problem in front of you.</li>
+              <li><strong>✕</strong> Ticket queues, SLAs measured in hours, engineers you never meet.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="md:col-6">
+          <div class="h-full rounded-2xl border border-primary bg-light p-8 dark:bg-darkmode-light">
+            <p class="mb-3 inline-block rounded bg-primary/10 px-3 py-1 text-sm font-semibold">Era Novum IT Model</p>
+            <h2 class="h4 mb-4">You Own the Kit — We Run It</h2>
+            <ul class="space-y-3">
+              <li><strong>✓</strong> <strong>Zero licence fees:</strong> open-source (FreeBSD, Linux) covers everything a small business needs.</li>
+              <li><strong>✓</strong> <strong>Refurbished enterprise gear:</strong> same capability, 10-20% of new price.</li>
+              <li><strong>✓</strong> <strong>Yours to keep:</strong> standard, documented systems you control.</li>
+              <li><strong>✓</strong> <strong>Built for uptime:</strong> the same approach we used in 5-star hotels.</li>
+              <li><strong>✓</strong> <strong>Direct support:</strong> you talk to the engineer who built it. Face to face.</li>
+            </ul>
           </div>
         </div>
       </div>
