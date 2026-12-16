@@ -1,19 +1,20 @@
 ---
-title: "Hey, I am John Doe!"
+title: "About Era Novum IT"
 meta_title: "About"
-description: "this is meta description"
+description: "About Era Novum IT. IT support, networks and firewalls for small London businesses."
 image: "/images/image-placeholder.png"
 draft: false
 ---
 
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis illum nesciunt commodi vel nisi ut alias excepturi ipsum, totam, labore tempora, odit ex iste tempore sed. Fugit voluptatibus perspiciatis assumenda nulla ad nihil, omnis vel, doloremque sit quam autem optio maiores, illum eius facilis et quo consectetur provident dolor similique! Enim voluptatem dicta expedita veritatis repellat dolorum impedit, provident quasi at.
+Between us we have spent over 30 years supporting IT for a group of ten five-star hotels in London and New York.
 
-### This is a title
+Hotels are hard on technology. Systems have to run at three in the morning with nobody watching, and you cannot ask a guest to reboot their television. That is where our habits come from.
 
-* Lorem ipsum, dolor sit amet
-* Enim voluptatem dicta expedita veritatis
-* Fugit voluptatibus perspiciatis assumenda
-* Enim voluptatem dicta expedita
-* Corporis illum nesciunt commodi vel
+We now do the same work for small businesses and professional practices: networks that stay up, backups that restore, a straight answer when something breaks, and a price agreed before we start.
 
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis illum nesciunt commodi vel nisi ut alias excepturi ipsum, totam, labore tempora, odit ex iste tempore sed. Fugit voluptatibus perspiciatis assumenda nulla ad nihil, omnis vel, doloremque sit quam autem optio maiores, illum eius facilis et quo consectetur provident dolor similique! Enim voluptatem dicta expedita veritatis repellat dolorum impedit, provident quasi at. Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis illum nesciunt commodi vel nisi ut alias excepturi ipsum, totam, labore tempora, odit ex iste tempore sed. Fugit voluptatibus perspiciatis assumenda nulla ad nihil, omnis vel, doloremque sit quam autem optio maiores, illum eius facilis et quo consectetur provident dolor similique! Enim voluptatem dicta expedita veritatis repellat dolorum impedit, provident quasi at.
+### How we work
+
+- **Reliable:** we treat a busy Monday the way a hotel treats a full house.
+- **Practical:** we pick hardware that fits your budget, and open-source where it does the job.
+- **Reachable:** you speak to the engineers directly, not a portal.
+- **Documented:** everything we install is written down, so you are not locked in.
