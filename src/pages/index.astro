@@ -87,7 +87,7 @@ const services = [
   <!-- Client logos -->
   <section class="section-sm">
     <div class="container text-center">
-      <p class="mb-8 opacity-80">Two of the businesses we look after</p>
+      <p class="mb-8 opacity-80">Businesses we look after</p>
       <div class="flex flex-wrap items-center justify-center gap-12">
         <img
           class="h-14 w-auto object-contain"
@@ -99,6 +99,18 @@ const services = [
           class="h-14 w-auto object-contain"
           src="/clients/twi-logo.png"
           alt="Treatments with Integrity logo"
+          loading="lazy"
+        />
+        <img
+          class="h-14 w-auto object-contain"
+          src="/clients/ddm-logo.png"
+          alt="D&D Movies logo"
+          loading="lazy"
+        />
+        <img
+          class="h-14 w-auto object-contain"
+          src="/clients/connectionhero-logo.svg"
+          alt="Connection Hero logo"
           loading="lazy"
         />
       </div>
@@ -287,12 +299,12 @@ const services = [
     <div class="container">
       <h2 class="mb-4 text-center">What our clients say</h2>
       <p class="mx-auto mb-12 max-w-2xl text-center">
-        Two of the businesses we look after, in their own words.
+        Three of the businesses we look after, in their own words.
       </p>
       <div class="row gy-6 justify-center">
         {
           testimonials.map((testimonial) => (
-            <div class="md:col-6">
+            <div class="md:col-6 lg:col-4">
               <figure class="flex h-full flex-col rounded-2xl border border-border p-8 dark:border-darkmode-border">
                 <blockquote class="mb-8 flex-1 text-lg leading-relaxed">
                   {testimonial.quote}
