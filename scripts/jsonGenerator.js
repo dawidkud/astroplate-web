@@ -7,8 +7,8 @@ const CONTENT_DEPTH = 2;
 const JSON_FOLDER = "./.json";
 const BLOG_FOLDER = "src/content/blog";
 
-// get data from markdown
 const getData = (folder, groupDepth) => {
+  if (!fs.existsSync(folder)) return [];
   const getPath = fs.readdirSync(folder);
   const removeIndex = getPath.filter((item) => !item.startsWith("-"));
 
@@ -48,18 +48,15 @@ const getData = (folder, groupDepth) => {
 };
 
 try {
-  // create folder if it doesn't exist
   if (!fs.existsSync(JSON_FOLDER)) {
     fs.mkdirSync(JSON_FOLDER);
   }
 
-  // create json files
   fs.writeFileSync(
     `${JSON_FOLDER}/posts.json`,
     JSON.stringify(getData(BLOG_FOLDER, 2)),
   );
 
-  // merger json files for search
   const postsPath = new URL(`../${JSON_FOLDER}/posts.json`, import.meta.url);
   const posts = JSON.parse(fs.readFileSync(postsPath, "utf8"));
   const search = [...posts];
