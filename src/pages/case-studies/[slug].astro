@@ -1,0 +1,47 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/partials/PageHeader.astro";
+import { cases } from "@/data/eranovum";
+
+export function getStaticPaths() {
+  return cases.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+const { item } = Astro.props;
+const title = item.title;
+const meta_title = item.client;
+const description = item.summary;
+---
+
+<Base title={title} meta_title={meta_title} description={description} image={item.cover}>
+  <PageHeader title={item.client} />
+  <section class="section">
+    <div class="container">
+      <div class="row justify-center">
+        <article class="lg:col-10">
+          <img class="mb-8 w-full rounded-2xl" src={item.cover} alt={item.client} loading="eager" />
+          <p class="mb-2 text-sm font-semibold opacity-80">{item.subtitle}</p>
+          <h1 class="h2 mb-6">{item.title}</h1>
+          <p class="mb-8 text-lg">{item.intro}</p>
+          {item.sections.map((section) => (
+            <div class="mb-8">
+              <h2 class="h3 mb-3">{section.heading}</h2>
+              {section.text && <p class="mb-4">{section.text}</p>}
+              {section.items && (
+                <ul class="space-y-3">
+                  {section.items.map((li) => (
+                    <li><strong>{li.lead}</strong> {li.text}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ))}
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a class="btn btn-primary" href="/contact">Talk to an engineer</a>
+            <a class="btn btn-outline-primary" href="/case-studies">More case studies</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</Base>

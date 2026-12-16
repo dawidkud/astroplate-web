@@ -1,0 +1,73 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/partials/PageHeader.astro";
+
+const title = "Bespoke IT and Open-Source Solutions";
+const meta_title = "Bespoke Solutions";
+const description = "Open-source and hybrid IT for small businesses: firewalls, virtualisation, storage and networks without the annual licence bill.";
+---
+
+<Base title={title} meta_title={meta_title} description={description}>
+  <PageHeader title={title} />
+  <section class="section">
+    <div class="container">
+      <div class="row justify-center">
+        <div class="lg:col-10">
+          <p class="mb-8 text-lg">Per-seat licences add up. We install open-source and hybrid systems that do the same job, and you keep the keys to them.</p>
+          <div class="row gy-4">
+            <div class="md:col-6">
+              <div class="h-full rounded-2xl border border-border p-8 dark:border-darkmode-border">
+                <p class="mb-3 inline-block rounded bg-red-500/10 px-3 py-1 text-sm font-semibold text-red-500">The Usual Bill</p>
+                <h2 class="h4 mb-4">Licences and Lock-In</h2>
+                <ul class="space-y-3">
+                  <li><strong>✕</strong> Per-user, per-device and per-gigabyte subscriptions.</li>
+                  <li><strong>✕</strong> Hardware replaced on the vendor's schedule, not yours.</li>
+                  <li><strong>✕</strong> Settings only the vendor can read, so leaving is painful.</li>
+                  <li><strong>✕</strong> Support for the licence, not for the problem in front of you.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="md:col-6">
+              <div class="h-full rounded-2xl border border-primary bg-light p-8 dark:bg-darkmode-light">
+                <p class="mb-3 inline-block rounded bg-primary/10 px-3 py-1 text-sm font-semibold">What We Do Instead</p>
+                <h2 class="h4 mb-4">You Own the Kit</h2>
+                <ul class="space-y-3">
+                  <li><strong>✓</strong> <strong>Lower licence costs:</strong> open-source (FreeBSD, Linux) covers most of what a small business needs.</li>
+                  <li><strong>✓</strong> <strong>Yours to keep:</strong> standard, documented systems you control.</li>
+                  <li><strong>✓</strong> <strong>Built for uptime:</strong> the same approach we used in hotels.</li>
+                  <li><strong>✓</strong> <strong>Direct support:</strong> you talk to the engineer who built it.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-gradient">
+    <div class="container">
+      <h2 class="mb-4 text-center">What We Install</h2>
+      <p class="mx-auto mb-10 max-w-2xl text-center">The same systems we run in hotels and offices across London.</p>
+      <div class="row gy-4">
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">Enterprise Hardware Firewalls</h3><p>We deploy hardened <strong>OPNsense</strong> and high-availability firewall pairs with automatic multi-WAN failover, stateful packet filtering, intrusion prevention, and VLAN isolation. They protect your perimeter without annual licence renewals.</p></div></div>
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">Modern Virtualisation &amp; Private Cloud</h3><p>Avoid unpredictable hypervisor price hikes. We design and maintain high-performance <strong>Proxmox VE</strong> server clusters with live migration, snapshotting, and lightweight LXC containers that make the most of your hardware.</p></div></div>
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">Immutable Backups &amp; Fast Storage</h3><p>Local and off-site data protection combining <strong>TrueNAS / ZFS</strong> storage, QNAP hardware, and immutable backups. Automated, air-gapped snapshots mean a lost server is a restore, not a rebuild.</p></div></div>
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">Proactive Network Telemetry</h3><p>We monitor your IT infrastructure 24/7 with practical telemetry and alerting. From switch port loads and access point interference to disk health and ISP latency, we find bottlenecks before they affect your staff.</p></div></div>
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">Zero-Trust Remote Access &amp; Mesh VPN</h3><p>Replace fragile legacy VPN concentrators. With <strong>WireGuard</strong> and <strong>Tailscale</strong> mesh overlays, your remote team connects securely to office resources and cloud systems with MFA and low latency.</p></div></div>
+        <div class="md:col-6 lg:col-4"><div class="h-full rounded-xl bg-body p-6 dark:bg-darkmode-body"><h3 class="h5 mb-2">High-Density Wi-Fi &amp; Switching</h3><p>With decades of experience rolling out hundreds of access points across 5-star hotels, we design high-density Wi-Fi networks (Ruckus, Aruba, UniFi) that reduce dead zones and make roaming reliable.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="mb-4">Want a second opinion on your network?</h2>
+        <p class="mb-8">A full overhaul, a firewall swap, or just a look at what you are paying for. Tell us what is bothering you.</p>
+        <a class="btn btn-primary mr-4" href="/contact">Speak to an engineer</a>
+        <a class="btn btn-outline-primary" href="/about">How we work</a>
+      </div>
+    </div>
+  </section>
+</Base>

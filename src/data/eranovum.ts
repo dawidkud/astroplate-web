@@ -1,0 +1,188 @@
+export const contact = {
+  email: 'hello@eranovumit.com',
+  phone: '020 3355 2215',
+  phoneHref: 'tel:+442033552215',
+};
+
+export const plans = [
+  {
+    name: 'Essential',
+    audience: 'For small offices and startups',
+    price: 'Custom quote',
+    period: 'project-based pricing',
+    featured: false,
+    features: [
+      'Device Monitoring',
+      'Email and Phone Support',
+      'Patching and Security Updates',
+      'Backup Checks',
+      'Quarterly Review',
+    ],
+    cta: { label: 'Ask for a Quote', href: '/contact' },
+  },
+  {
+    name: 'Business',
+    badge: 'Most Popular',
+    audience: 'For growing businesses',
+    price: 'Custom quote',
+    period: 'project-based pricing',
+    featured: true,
+    features: [
+      'Priority Response, Including Out of Hours',
+      'Firewall & Network Management',
+      'Remote Support',
+      'On-Site Visits in London',
+      'Phone and Broadband Supplier Management',
+      'Backup Testing & Recovery Drills',
+    ],
+    cta: { label: 'Talk to Us', href: '/contact' },
+  },
+  {
+    name: 'Custom',
+    audience: 'For multi-site setups',
+    price: 'Tailored',
+    period: 'scoped per project',
+    featured: false,
+    features: [
+      'A Named Lead Engineer',
+      'Full Infrastructure Design & Rollout',
+      'Network & Wi-Fi Design',
+      'Security Audits',
+      'Staff Training',
+    ],
+    cta: { label: 'Discuss Your Project', href: '/contact' },
+  },
+];
+
+export const compareRows = [
+  { label: 'Device and Network Monitoring', values: [true, true, true] },
+  { label: 'Email and Phone Support', values: [true, true, true] },
+  { label: 'Backups and Restore Checks', values: [true, true, true] },
+  { label: 'Priority Response, Including Out of Hours', values: [false, true, true] },
+  { label: 'Firewall and Network Management', values: [false, true, true] },
+  { label: 'On-Site Visits in London', values: [false, true, true] },
+  { label: 'A Named Lead Engineer', values: [false, false, true] },
+  { label: 'Recovery Plan and Testing', values: [false, false, true] },
+];
+
+export const faqs = [
+  {
+    question: 'What types of businesses do you support?',
+    answer:
+      'Small and medium businesses, professional practices and independent hotels around London. Most of our clients are too small for an in-house IT department and too busy to manage contractors themselves.',
+  },
+  {
+    question: 'How does your support differ from a standard MSP?',
+    answer:
+      'A large provider passes you between a ticket queue and a phone script. We are two people who know your building and your kit, so you get the same engineer each time.',
+  },
+  {
+    question: 'Do you offer one-off projects or only ongoing support?',
+    answer:
+      'Both. Some clients want a monthly retainer. Others call us for one job, such as a Wi-Fi overhaul, a firewall replacement or a move to new premises.',
+  },
+  {
+    question: 'What is your response time for support requests?',
+    answer:
+      'It depends on the plan, and we put the response time in writing before you sign anything. Outages come first.',
+  },
+  {
+    question: 'Can you work alongside our existing internal staff?',
+    answer:
+      'Yes. We often work alongside in-house teams, taking on the network, security or project work they do not have time for.',
+  },
+];
+
+export type CaseStudy = {
+  slug: 'rail' | 'twi';
+  client: string;
+  logo: string;
+  title: string;
+  subtitle: string;
+  summary: string;
+  cover: string;
+  intro: string;
+  sections: { heading: string; text?: string; items?: { lead: string; text: string }[] }[];
+};
+
+export const cases: CaseStudy[] = [
+  {
+    slug: 'rail',
+    client: 'RAIL (Rope Access In London)',
+    logo: '/clients/rail-logo.webp',
+    title: 'RAIL: Reliable IT for a Business That Works at Height',
+    subtitle: 'Supporting a London rope access specialist since 2017',
+    summary:
+      'Since 2017 we have looked after RAIL’s entire IT estate: office Wi-Fi, firewalls, central file storage and backups, a fleet of Apple Macs, and secure remote access for staff working on site across London.',
+    cover: '/images/case-studies/rail-cover.jpg',
+    intro:
+      'RAIL (Rope Access In London) provides industrial abseiling and building maintenance services across the capital. We have supported their IT since 2017 through growth, office moves, and an increasingly mobile workforce.',
+    sections: [
+      {
+        heading: 'The Challenge',
+        text:
+          'RAIL’s team rarely sits at a desk. Supervisors and technicians work on sites across London, while the office coordinates jobs, quotes, risk assessments, and photographs. IT had to work reliably in the office, on the road, and on site. Their Apple-based setup also needed a support partner who understood macOS as well as mainstream business systems.',
+      },
+      {
+        heading: 'What We Do',
+        items: [
+          { lead: 'Wi-Fi & networking:', text: 'managed wireless and switching in the office so the whole team can work side by side without dropouts, with guest access kept separate from business systems.' },
+          { lead: 'Firewalls & security:', text: 'a hardened perimeter firewall with content filtering and intrusion prevention, plus segmented networks that keep office systems protected from guest and contractor devices.' },
+          { lead: 'File storage & backups:', text: 'a central file server giving the whole team one shared, versioned workspace for quotes, job sheets, and site photos. It is backed up automatically every day, with off-site copies, so a lost laptop never means lost work.' },
+          { lead: 'Apple computers:', text: 'day-to-day support for the office Macs, including setup, updates, troubleshooting, and advice on Apple hardware, so the machines the team relies on just work.' },
+          { lead: 'Remote user support:', text: 'secure remote access for staff on site and working from home, with fast, direct help from the engineers who know their setup. No ticket queue, no scripts.' },
+        ],
+      },
+      {
+        heading: 'Results',
+        items: [
+          { lead: 'Nine years and counting:', text: 'RAIL has trusted us with their IT since 2017, through growth and change.' },
+          { lead: 'One shared workspace:', text: 'quotes, assessments and site photos live in one backed-up place, accessible from the office and from site.' },
+          { lead: 'Issues fixed fast:', text: 'remote support from engineers who know the setup means problems are resolved in minutes, not days.' },
+        ],
+        text:
+          'RAIL’s work happens hundreds of feet in the air; their IT has to be the dependable part. Nine years on, we remain their IT team, one call away when they need us.',
+      },
+    ],
+  },
+  {
+    slug: 'twi',
+    client: 'Treatments with Integrity',
+    logo: '/clients/twi-logo.png',
+    title: 'Treatments with Integrity: Reliable IT for a Wellness Studio Near Liverpool Street',
+    subtitle: 'ISP upgrades, treatment-room Wi-Fi, remote access & Apple laptop support for the business owner',
+    summary:
+      'We helped this multi-practitioner wellness studio upgrade their internet connection, cover their treatment rooms with reliable Wi-Fi, and give the owner secure remote access and Apple laptop support so they can focus on care, not connectivity.',
+    cover: '/images/case-studies/twi-cover.jpg',
+    intro:
+      'Treatments with Integrity is a multi-practitioner wellness studio near Liverpool Street Station, offering Pilates, holistic therapies, and fully equipped treatment rooms for independent practitioners. Their IT needed to be invisible: reliable internet, solid Wi-Fi in every room, and simple remote access for the owner.',
+    sections: [
+      {
+        heading: 'The Challenge',
+        text:
+          'The studio’s existing ISP was unreliable and slow, causing dropped video calls and frustration for practitioners running hybrid sessions. Wi-Fi did not reach the far treatment rooms, and the business owner, who splits time between the studio, home, and travel, needed secure, simple remote access to the practice management system and files. Their primary device is a MacBook Pro, and they wanted support from someone who understands the Apple ecosystem.',
+      },
+      {
+        heading: 'What We Do',
+        items: [
+          { lead: 'ISP upgrade & failover:', text: 'switched to a business-grade fibre line with a 4G/5G backup link on an OPNsense firewall, so the studio stays online even if the primary circuit drops.' },
+          { lead: 'Full-coverage Wi-Fi:', text: 'deployed a multi-AP wireless system (UniFi) tuned for the studio layout so every treatment room has strong, stable coverage for video consultations, music streaming, and client devices.' },
+          { lead: 'Secure remote access:', text: 'set up a WireGuard/Tailscale mesh so the owner connects to the studio network from anywhere. Practice management software, shared files, and printers all work as if they were on site.' },
+          { lead: 'Apple laptop support:', text: 'ongoing macOS support for the owner’s MacBook Pro, including macOS updates, security hardening, a Time Machine backup strategy, and rapid troubleshooting when issues arise.' },
+          { lead: 'Proactive monitoring:', text: 'continuous monitoring on the firewall, APs and uplink so we spot ISP degradation or Wi-Fi issues before the studio notices.' },
+        ],
+      },
+      {
+        heading: 'Results',
+        items: [
+          { lead: 'No dropped sessions during ISP outages:', text: 'dual-WAN failover has kept the studio online each time the primary circuit dropped.' },
+          { lead: 'Full coverage:', text: 'practitioners run hybrid sessions and stream treatment music without dropouts.' },
+          { lead: 'Owner works from anywhere:', text: 'a mesh VPN means the MacBook Pro works like an office computer from anywhere, with no clunky corporate VPN client.' },
+          { lead: 'Mac support from a Mac user:', text: 'the owner has direct access to an engineer who works on a Mac every day. No ticket queue, no Windows-only scripts.' },
+        ],
+        text:
+          'The studio now stays online through ISP outages, every treatment room has coverage, and the owner can reach the practice system from wherever they are. When something does need attention, there is one number to call.',
+      },
+    ],
+  },
+];

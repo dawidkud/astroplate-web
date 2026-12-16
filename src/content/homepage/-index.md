@@ -21,8 +21,8 @@ features:
       - "Monitoring and practical support when something breaks"
     button:
       enable: true
-      label: "Talk to an engineer"
-      link: "/contact"
+      label: "See support & pricing"
+      link: "/pricing"
 
   - title: "Built for businesses that need IT to just work"
     image: "/images/service-2.png"

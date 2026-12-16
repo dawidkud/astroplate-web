@@ -1,0 +1,31 @@
+---
+import Base from "@/layouts/Base.astro";
+import PageHeader from "@/partials/PageHeader.astro";
+import { cases } from "@/data/eranovum";
+
+const title = "Case Studies";
+const meta_title = "Case Studies";
+const description = "How we set up and support IT for London businesses.";
+---
+
+<Base title={title} meta_title={meta_title} description={description}>
+  <PageHeader title={title} />
+  <section class="section">
+    <div class="container">
+      <p class="mx-auto mb-10 max-w-2xl text-center text-lg">How we set up and support IT for London businesses.</p>
+      <div class="row gy-5 justify-center">
+        {cases.map((item) => (
+          <div class="md:col-6">
+            <article class="h-full rounded-2xl border border-border bg-light p-6 dark:border-darkmode-border dark:bg-darkmode-light">
+              <img class="mb-5 h-16 w-auto object-contain" src={item.logo} alt={`${item.client} logo`} loading="lazy" />
+              <p class="mb-2 text-sm font-semibold opacity-80">{item.client}</p>
+              <h2 class="h4 mb-3"><a class="block hover:text-primary" href={`/case-studies/${item.slug}`}>{item.title}</a></h2>
+              <p class="mb-5 opacity-90">{item.summary}</p>
+              <a class="btn btn-outline-primary btn-sm" href={`/case-studies/${item.slug}`}>Read case study</a>
+            </article>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
