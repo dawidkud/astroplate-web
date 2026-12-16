@@ -22,6 +22,17 @@ We now do the same work for small businesses and professional practices: network
 
 - **Built for uptime:** the same 24/7 mindset we used in hotels. We monitor, we patch, we plan — so things don't break in the first place.
 
+### Platforms & Technologies We Run
+
+Decades of hands-on experience with enterprise-grade systems — now deployed for small businesses.
+
+- **Wireless:** Ruckus Wireless (SmartZone, VSZ, Unleashed), Aruba (Instant, Central, AOS-CX), Ubiquiti UniFi, Cisco Meraki
+- **Switching & Routing:** HPE/Aruba (AOS-CX, AOS-S), Ruckus ICX, MikroTik RouterOS, OPNsense
+- **Firewall & Security:** OPNsense (HA, multi-WAN, IDS/IPS), FortiGate (legacy support)
+- **Virtualization & Storage:** Proxmox VE (HA clusters, LXC, ZFS), TrueNAS / ZFS, QNAP
+- **Remote Access & VPN:** WireGuard, Tailscale, OpenVPN
+- **Monitoring & Management:** Zabbix, Uptime Kuma, Ansible, NetBox
+
 ### How we work
 
 - **Reliable:** we treat a busy Monday the way a hotel treats a full house.
