@@ -12,6 +12,16 @@ Hotels are hard on technology. Systems have to run at three in the morning with 
 
 We now do the same work for small businesses and professional practices: networks that stay up, backups that restore, a straight answer when something breaks, and a price agreed before we start.
 
+### Our Approach
+
+- **Face-to-face, not ticket queues:** you talk to the engineer who knows your setup. No tier-1 scripts, no bouncing between agents, no "have you tried rebooting" when the fibre is down.
+
+- **Affordable hardware, not enterprise prices:** we source reliable second-hand enterprise gear — firewalls, switches, servers — at a fraction of new cost. Your budget buys capability, not a vendor's margin.
+
+- **Open source, no lock-in:** OPNsense, Proxmox, TrueNAS, WireGuard, Linux. You own the config, the data, and the keys. If we part ways, you keep everything — documented and working.
+
+- **Built for uptime:** the same 24/7 mindset we used in hotels. We monitor, we patch, we plan — so things don't break in the first place.
+
 ### How we work
 
 - **Reliable:** we treat a busy Monday the way a hotel treats a full house.
