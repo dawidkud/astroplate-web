@@ -33,6 +33,13 @@ Decades of hands-on experience with enterprise-grade systems — now deployed fo
 - **Remote Access & VPN:** WireGuard, Tailscale, OpenVPN
 - **Monitoring & Management:** Zabbix, Uptime Kuma, Ansible, NetBox
 
+### Services & Capabilities
+
+- **Wi-Fi — small and large scale:** from a single office to multi-site hotel portfolios (500+ APs). Design, RF surveys, deployment, roaming, DPSK/802.1X, captive portals.
+- **IP telephony:** SIP trunking, hosted PBX (Mitel, Switchvox, 3CX), handset provisioning, failover, call recording, integration with PMS/CRM.
+- **File storage & sharing:** TrueNAS/ZFS, QNAP, Nextcloud, SMB/NFS/S3 — on-prem, hybrid, or cloud-backed. Permissions, snapshots, replication.
+- **Backup & disaster recovery:** immutable backups, air-gapped copies, Veeam, Proxmox Backup Server, RTO/RPO planning, test restores.
+
 ### How we work
 
 - **Reliable:** we treat a busy Monday the way a hotel treats a full house.
