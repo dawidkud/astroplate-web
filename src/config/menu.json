@@ -9,49 +9,14 @@
       "url": "/about"
     },
     {
-      "name": "Services",
-      "url": "",
-      "hasChildren": true,
-      "children": [
-        {
-          "name": "Services",
-          "url": "/#services"
-        },
-        {
-          "name": "Bespoke Solutions",
-          "url": "/bespoke-solutions"
-        },
-        {
-          "name": "Support & Pricing",
-          "url": "/pricing"
-        },
-        {
-          "name": "Case Studies",
-          "url": "/case-studies"
-        },
-        {
-          "name": "Contact",
-          "url": "/contact"
-        }
-      ]
+      "name": "Contact",
+      "url": "/contact"
     }
   ],
   "footer": [
     {
       "name": "About",
       "url": "/about"
-    },
-    {
-      "name": "Bespoke Solutions",
-      "url": "/bespoke-solutions"
-    },
-    {
-      "name": "Case Studies",
-      "url": "/case-studies"
-    },
-    {
-      "name": "Support & Pricing",
-      "url": "/pricing"
     },
     {
       "name": "Contact",
